@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Weather App</title>
+    <style>
+        /* Reset default margin/padding */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, Helvetica, sans-serif;
+        }
+
+        body {
+            background: linear-gradient(to right, #74ebd5, #ACB6E5);
+            color: #333;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+        }
+
+        .weather-container {
+            background-color: rgba(255, 255, 255, 0.85);
+            padding: 30px 50px;
+            border-radius: 15px;
+            text-align: center;
+            box-shadow: 0px 10px 30px rgba(0, 0, 0, 0.2);
+        }
+
+        h1 {
+            font-size: 2em;
+            margin-bottom: 20px;
+            color: #444;
+        }
+
+        h2 {
+            font-size: 1.8em;
+            margin-bottom: 10px;
+            color: #222;
+        }
+
+        h3 {
+            font-size: 1.2em;
+            margin-bottom: 15px;
+            color: #555;
+        }
+
+        p {
+            font-size: 1em;
+            color: #666;
+        }
+
+        .temp-status {
+            font-weight: bold;
+            color: #007BFF;
+        }
+
+        /* Responsive for mobile */
+        @media (max-width: 500px) {
+            .weather-container {
+                padding: 20px 30px;
+            }
+            h1 {
+                font-size: 1.5em;
+            }
+            h2 {
+                font-size: 1.3em;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="weather-container">
+        <h1>Weather in {%location%}, {%country%}</h1>
+        <h2>Temperature: {%temp_val%}°C</h2>
+        <h3>Min: {%temp_min%}°C | Max: {%temp_max%}°C</h3>
+        <p>Weather Status: <span class="temp-status">{%temp_status%}</span></p>
+    </div>
+</body>
+</html>
